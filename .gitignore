@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+venv/
+ENV/
+data/*.csv
+data/*.parquet
+mlruns/
+lightning_logs/
+.ipynb_checkpoints/
+*.log
